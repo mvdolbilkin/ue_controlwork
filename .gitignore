@@ -1,0 +1,37 @@
+# Unreal Engine сохраняет здесь результаты сборки, кеши, логи и автосохранения.
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/**/Intermediate/
+/Plugins/**/Saved/
+
+# Локальные сборки игры
+/Windows/
+/WindowsNoEditor/
+/PackagedBuilds/
+
+# Файлы редакторов и сгенерированные проекты
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+*.sln.DotSettings.user
+*.xcodeproj/
+*.xcworkspace/
+
+# Служебные файлы операционной системы
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Карта хранит часть объектов отдельно. Оставляем их в репозитории.
+!/Content/__ExternalActors__/
+!/Content/__ExternalObjects__/
